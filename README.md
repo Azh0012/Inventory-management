@@ -33,13 +33,13 @@ npx expo-doctor
 
 ## Features
 
-:- Dashboard: today's sales, profit, number of bills, total stock value, and a list of items that need restocking.
-:- Stock management: add, edit and delete products with category, buying price, selling price, quantity and a custom low-stock limit.
-:- Search and filter: find products by name or category, or show only low and out-of-stock items.
-:- Quick restock: add +5, +10 or +50 units when new stock arrives.
-:- Billing: tap products to build a bill, adjust quantities, and complete the sale. Stock reduces automatically and a sale can't exceed available stock.
-:- Sales history: every bill is saved with its items, total and profit.
-:- Works offline: all data is stored on the device, so no internet or account is needed.
+- Dashboard: today's sales, profit, number of bills, total stock value, and a list of items that need restocking.
+- Stock management: add, edit and delete products with category, buying price, selling price, quantity and a custom low-stock limit.
+- Search and filter: find products by name or category, or show only low and out-of-stock items.
+- Quick restock: add +5, +10 or +50 units when new stock arrives.
+- Billing: tap products to build a bill, adjust quantities, and complete the sale. Stock reduces automatically and a sale can't exceed available stock.
+- Sales history: every bill is saved with its items, total and profit.
+- Works offline: all data is stored on the device, so no internet or account is needed.
 
 ## Screenshots
 
@@ -51,13 +51,13 @@ npx expo-doctor
 
 ## Tech Stack
 
-:- React Native with Expo
-:-React Navigation (bottom tabs and native stack)
-:-AsyncStorage for local data
-:-React Context API for state management
+- React Native with Expo
+- React Navigation (bottom tabs and native stack)
+- AsyncStorage for local data
+- React Context API for state management
 
-Project Structure
-ShopStock/
+## Project Structure
+-ShopStock/
 ├── App.js                     # Navigation setup and app entry
 └── src/
     ├── theme.js               # Colors and currency formatter
@@ -70,11 +70,11 @@ ShopStock/
         ├── ProductFormScreen.js
         ├── SellScreen.js
         └── HistoryScreen.js
-🚀 Getting Started
-Prerequisites
-Node.js (LTS version)
-The Expo Go app on your phone (Play Store or App Store), or an Android/iOS emulator
-Installation
+## Getting Started
+- Prerequisites
+- Node.js (LTS version)
+- The Expo Go app on your phone (Play Store or App Store), or an Android/iOS emulator
+## Installation
 bash
 # 1. Clone the repository
 git clone https://github.com/<your-username>/ShopStock.git
@@ -94,20 +94,20 @@ Starting from scratch instead
 
 If you are recreating the project from the source files only:
 
-bash
-npx create-expo-app@latest ShopStock --template blank
+## bash
+- npx create-expo-app@latest ShopStock --template blank
 cd ShopStock
-npx expo install @react-native-async-storage/async-storage react-native-screens react-native-safe-area-context
+- npx expo install @react-native-async-storage/async-storage react-native-screens react-native-safe-area-context
 npm install @react-navigation/native @react-navigation/bottom-tabs @react-navigation/native-stack
 
 Then replace App.js and add the src folder from this repo.
 
-📖 How to Use
-Open Stock and tap + to add your products with prices and quantity.
-When new items arrive, tap the small + on a product to restock it.
-Open New sale, tap products to add them to the bill, then tap Complete sale.
-Check Today for sales, profit and low-stock warnings, and Sales history for past bills.
-🗺️ Roadmap
+## How to Use
+- Open Stock and tap + to add your products with prices and quantity.
+- When new items arrive, tap the small + on a product to restock it.
+- Open New sale, tap products to add them to the bill, then tap Complete sale.
+- Check Today for sales, profit and low-stock warnings, and Sales history for past bills.
+## Roadmap
 [ ] Barcode scanning for products and billing
 [ ] Shareable PDF bills
 [ ] Cloud backup and multi-device sync
